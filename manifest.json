@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "binomial-tree",
+      "name": "Binomial Tree Pricing",
+      "short_description": "Step through the Cox-Ross-Rubinstein lattice to price European and American options. Watch backward induction unfold and compare early exercise boundaries.",
+      "task": "pricing",
+      "subcategory": "numerical",
+      "tags": ["binomial", "lattice", "american-options"],
+      "year_introduced": 1979,
+      "key_paper": "Cox, Ross & Rubinstein (1979)",
+      "complexity": "beginner",
+      "use_cases": ["American option pricing", "Early exercise analysis", "Convergence to BS"],
+      "related_models": ["black-scholes", "monte-carlo"]
+    }
+  ]
+}
